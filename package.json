@@ -8,7 +8,6 @@
     "start": "next start",
     "lint": "next lint"
   },
-  "packageManager": "npm@10.8.2",
   "dependencies": {
     "@hookform/resolvers": "^3.9.0",
     "@phosphor-icons/react": "^2.1.7",
@@ -25,8 +24,12 @@
     "@tanstack/react-query-devtools": "^5.51.15",
     "@tanstack/zod-form-adapter": "^0.26.4",
     "@uppy/core": "^4.0.1",
+    "@uppy/dashboard": "^4.0.1",
     "@uppy/drag-drop": "^4.0.1",
+    "@uppy/file-input": "^4.0.0",
+    "@uppy/progress-bar": "^4.0.0",
     "@uppy/react": "^4.0.1",
+    "@uppy/status-bar": "^4.0.0",
     "@uppy/xhr-upload": "^4.0.2",
     "axios": "^1.7.2",
     "class-variance-authority": "^0.7.0",
@@ -51,5 +54,6 @@
     "postcss": "^8.4.40",
     "tailwindcss": "^3.4.7",
     "typescript": "^5.5.4"
-  }
+  },
+  "packageManager": "pnpm@9.6.0+sha512.38dc6fba8dba35b39340b9700112c2fe1e12f10b17134715a4aa98ccf7bb035e76fd981cf0bb384dfa98f8d6af5481c2bef2f4266a24bfa20c34eb7147ce0b5e"
 }
